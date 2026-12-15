@@ -5,7 +5,8 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
+  let r = 0;
 
   return (
     <>
@@ -18,7 +19,7 @@ function App() {
         <div>
           <h1>Get started</h1>
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            Editeded <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
         <button

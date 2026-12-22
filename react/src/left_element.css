@@ -1,0 +1,50 @@
+.imgs_pack_1{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 25px;
+    z-index: 100;
+}
+
+.thewrapp{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap:45px;
+    justify-content: center;
+    z-index: 100;
+}
+
+h1{
+    font-size: 73px;
+    font-weight: light;
+    color: lightgray;
+    margin-bottom: -70px;
+    margin-left: -30px;
+    margin-top: 20px;
+}
+
+
+h2{
+    font-size: 45px;
+    font-weight: light;
+}
+
+p{
+    width: 500px;
+    font-size: 20px;
+    color: gray;
+}
+
+.goview{
+    text-decoration: underline ;
+}
+
+.bottomlines{
+    height: 140px;
+    width: 1700px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: -110px;
+    z-index: 1;
+}

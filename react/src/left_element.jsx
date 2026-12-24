@@ -4,12 +4,14 @@ export default function Left({image1, image2, image3, text1, text2, text3, colou
     let bg_style1 = image1
     let bg_style2 = image2
     let bg_style3 = image3
+    console.log(bg_style2)
     if (!image1){
         bg_style1 = 'https://livearena.ru/_nuxt/img/image-placeholder.9cc67c9.jpg'
     }
     if (!image2){
         bg_style2 = 'https://livearena.ru/_nuxt/img/image-placeholder.9cc67c9.jpg'
     }
+   
     if (!image3){
         bg_style3 = 'https://livearena.ru/_nuxt/img/image-placeholder.9cc67c9.jpg'
     }
@@ -30,9 +32,6 @@ export default function Left({image1, image2, image3, text1, text2, text3, colou
     if(!colour){
         colorr = '#696969'
     }
-    function Gos() {
-        console.log(colorr);
-    }
     return(
         <>
             <div className="marginizer"></div>
@@ -40,7 +39,7 @@ export default function Left({image1, image2, image3, text1, text2, text3, colou
                 <div className="imgs_pack_1">
                     <div style={{backgroundImage: `url(${bg_style1})`, height:'470px',width:'53px'}}></div>
                     <div style={{backgroundImage: `url(${bg_style2})`, height:'470px',width:'470px'}}></div>
-                    <div style={{backgroundImage: `url(${bg_style3})`, height:'290px',width:'140px',marginBottom:'-55px'}}></div>
+                    <div id='bottleview' style={{backgroundImage: `url(${bg_style3})`, height:'290px',width:'140px',marginBottom:'-55px'}}></div>
                 </div>
 
                 <div className="text_pack_2">
@@ -49,7 +48,6 @@ export default function Left({image1, image2, image3, text1, text2, text3, colou
                     <p >{txt3}</p>
                     <a href='https://www.kleankanteen.com/pages/klean-coat' style={{textDecoration:'underline', color:colorr,marginTop:'50px'}}>VIEW DETAILS</a>
                 </div>
-                <Gos />
             </div>
             <div className="bottomlines">
                 <div className="ln1" style={{backgroundColor: colorr, width:'1000px'}}></div>
